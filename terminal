@@ -1,0 +1,2 @@
+cd auth
+go mod tidy 
