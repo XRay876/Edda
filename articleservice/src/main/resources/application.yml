@@ -1,0 +1,20 @@
+server:
+  port: 8082
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+      database: ${MONGO_DB_NAME}
+  kafka:
+    admin:
+      properties:
+        bootstrap.servers: ${KAFKA_BROKER}
+    topic:
+      article-saved:
+        name: edda.article.saved
+        partitions: 3
+        replication-factor: 1
+
+jwt:
+  secret: ${JWT_SECRET}

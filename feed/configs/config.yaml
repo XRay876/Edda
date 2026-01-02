@@ -1,0 +1,21 @@
+server:
+  port: "8089"
+  environment: "dev"
+
+user_db:
+  uri: "mongodb://mongo:27017"
+  db_name: "your_dp"
+  collection: "users"
+
+kafka:
+  brokers:
+    - "kafka:9092"
+  topic: "your_topic"
+
+jwt:
+  secret: "your_super_secret_key_more_text_for_decoding"
+
+feed_generator_db:
+  uri: "mongodb://mongo:27017"
+  db_name: "articles_db"
+  collection: "articles"
